@@ -1,0 +1,44 @@
+1. Importing the packages
+2. Exploring the dataset
+	- Use the model file DataRepository.sav
+3. Data Visualization
+	- Correlation Matrix
+	- Sample outcome
+4. Feature selection
+	- Statistically Robust Feature Selection
+5. Input feature columns stored in X variable and output column stored in y variable
+6. Resampling the data
+	- Oversampling using SMOTE
+7. Train-Test split
+8. Build the Model
+	- ANN-Net
+	- Logistic Regression
+	- LDA
+	- Naive Bayes
+	- KNN
+	- SVM (linear)
+	- SVM (rbf)
+	- Voting Classifier ( Quantum SVM + Boosted DT)
+	
+9. Comparing the models with accuracy, precision, recall, f1 score, MCC
+10. Comparison Graphs are generated with scores of all models.
+11. Save the best trained model using joblib
+12. XAI used to explain feature dependincy
+
+FrontEnd 
+-------- 
+1. Frontend is developed with help of Flask Framework, along with Registration and Login setup with support of Sqlite DB 
+2. For the frontend we used the data for prediction 
+3. User gives input as Feature Values 
+4. The given input is preprocessed for prediction 
+5. Trained model is used for prediction 
+6. Final outcome is displayed through frontend
+
+Extension:
+------------
+in base paper author used different ML model compare and used ensemble model along with balancing technique to handle imbalanced data. 
+
+As an extension, we implemented a Voting Classifier combining Quantum SVM and Boosted Decision Tree, which achieved 100% accuracy on the test set. To enhance interpretability, we also applied XAI techniques (LIME and SHAP) to explain feature importance and improve model transparency.
+
+Note: The 100% accuracy is due to the limited number of testing records, which may not fully represent real-world variability. This result indicates strong model performance but should be validated further on larger and more diverse datasets.
+
